@@ -135,9 +135,9 @@ Locks a render layer/element to the headset's view (rather than world space) and
 | Command | Values | Description |
 | --- | --- | --- |
 | `setprop debug.oculus.headlock [value]` | `0` (off), `1`, `3` | Headlock mode. `1` appears to enable/start headlocking; `3` is used as an end/alternate state in the sequence below. Exact mode meanings aren't officially documented. |
-| `setprop debug.oculus.headlock.translation.z [value]` | float, e.g. `-0.5` to `-62.5`, or `1` | Distance offset (in meters) of the headlocked element along the Z axis. Negative pushes it away from the viewer. |
+| `setprop debug.oculus.headlock.translation.z or y [value]` | float, e.g. `-0.5` to `-62.5`, or `1` | Distance offset (in meters) of the headlocked element along the Z axis. Negative pushes it away from the viewer. |
 
-Example — ramp the headlocked element's Z distance out smoothly, then reset:
+Example — ramp the headlocked element's Z or Y distance out smoothly, then reset:
 
 ```bash
 setprop debug.oculus.headlock 1
