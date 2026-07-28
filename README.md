@@ -152,7 +152,7 @@ setprop debug.oculus.headlock.translation.z 1
 setprop debug.oculus.headlock 0
 ```
 
-This steps `translation.z` from `-0.5` down to `-62.0` in 0.5m increments (a smooth animated push-out), then snaps it back to `1` and switches headlock to mode `3`.
+This steps `translation.z` from `-0.5` down to `-62.0` in 0.5m increments (a smooth animated push-out), then snaps it back to `1` and switches headlock to mode `0`.
 
 ## Overlay / Debug Stats
 
